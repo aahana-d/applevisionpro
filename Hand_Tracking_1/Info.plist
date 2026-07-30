@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- World Sensing Permission for Scene Reconstruction -->
+    <key>NSWorldSensingUsageDescription</key>
+    <string>This app needs access to your surroundings to create a 3D map of the Wang 2500 lab space and enable spatial object placement for inventory tracking.</string>
+    
+    <!-- Hand Tracking Permission for Gesture Controls -->
+    <key>NSHandTrackingUsageDescription</key>
+    <string>This app uses hand tracking to enable intuitive gesture controls for starting/stopping scans, opening inventory, and managing spatial data in the lab environment.</string>
+    
+    <!-- Camera Access (if needed for YOLO in future) -->
+    <key>NSCameraUsageDescription</key>
+    <string>Camera access is required for object detection and inventory tracking using computer vision models.</string>
+    
+    <!-- Application Scene Manifest -->
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <true/>
+        <key>UISceneConfigurations</key>
+        <dict/>
+    </dict>
+    
+    <!-- Required Device Capabilities -->
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>arm64</string>
+    </array>
+    
+    <!-- App Display Name -->
+    <key>CFBundleDisplayName</key>
+    <string>Wang 2500 Mapper</string>
+    
+    <!-- App Version -->
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    
+    <!-- Build Version -->
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    
+    <!-- Supported Orientations (visionOS) -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+</dict>
+</plist>

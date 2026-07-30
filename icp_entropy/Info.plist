@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Existing world sensing permission -->
+	<key>NSWorldSensingUsageDescription</key>
+	<string>This app scans the room geometry to track object positions and detect changes over time.</string>
+
+	<!-- NEW: Required for HandTrackingProvider (fist gesture recognition) -->
+	<!-- No Enterprise license needed — available under standard visionOS developer program -->
+	<key>NSHandsTrackingUsageDescription</key>
+	<string>Hand tracking is used to detect a closed-fist gesture that repositions the control panel in 3D space.</string>
+
+	<!-- NEW: Required for CameraFrameProvider (YOLO object detection) -->
+	<!-- Standard stereo cameras only — no Enterprise entitlement needed.  -->
+	<!-- NOTE: If you later upgrade to full main-camera (passthrough) access -->
+	<!-- via com.apple.developer.arkit.main-camera-access.allow, that key    -->
+	<!-- DOES require an Apple Developer Enterprise account.                  -->
+	<key>NSCameraUsageDescription</key>
+	<string>Camera access is used to run real-time object detection so the app can identify and name objects that have moved between scans.</string>
+
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationPreferredDefaultSceneSessionRole</key>
+		<string>UIWindowSceneSessionRoleApplication</string>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UISceneSessionRoleImmersiveSpaceApplication</key>
+			<array>
+				<dict>
+					<key>UISceneInitialImmersionStyle</key>
+					<string>UIImmersionStyleFull</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
+</dict>
+</plist>

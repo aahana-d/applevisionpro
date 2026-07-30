@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- World Sensing Permission for Scene Reconstruction and World Anchors -->
+    <key>NSWorldSensingUsageDescription</key>
+    <string>This app needs access to your surroundings to create 3D maps, track object positions persistently, and detect changes in the Wang 2500 lab environment.</string>
+    
+    <!-- Camera Access for Future YOLO Integration -->
+    <key>NSCameraUsageDescription</key>
+    <string>Camera access is required for object detection and identification using computer vision models to track lab equipment.</string>
+    
+    <!-- Application Scene Manifest -->
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <true/>
+        <key>UISceneConfigurations</key>
+        <dict/>
+    </dict>
+    
+    <!-- Required Device Capabilities -->
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>arm64</string>
+    </array>
+    
+    <!-- App Display Name -->
+    <key>CFBundleDisplayName</key>
+    <string>Spatial Tracker</string>
+    
+    <!-- App Version -->
+    <key>CFBundleShortVersionString</key>
+    <string>2.0</string>
+    
+    <!-- Build Version -->
+    <key>CFBundleVersion</key>
+    <string>1</string>
+</dict>
+</plist>
